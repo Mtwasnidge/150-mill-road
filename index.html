@@ -3,9 +3,9 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>150 Mill Road, Pooles Corner PEI | $750,000</title>
-<meta name="description" content="A private 4.06-acre retreat in Pooles Corner, PEI: 3 bed, 2 bath chalet with a swimming pond, wood-fired sauna, geodesic event dome and a separate cottage lot. $750,000.">
-<meta property="og:title" content="150 Mill Road, Pooles Corner PEI | $750,000">
+<title>150 Mill Road, Pooles Corner PEI | $699,000</title>
+<meta name="description" content="A private 4.06-acre retreat in Pooles Corner, PEI: 3 bed, 2 bath chalet with a swimming pond, wood-fired sauna, geodesic event dome and a separate cottage lot. $699,000.">
+<meta property="og:title" content="150 Mill Road, Pooles Corner PEI | $699,000">
 <meta property="og:description" content="4.06 private acres with a swimming pond, wood-fired sauna, event dome and established rental income.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://150-mill-road.vercel.app/">
@@ -15,7 +15,7 @@
 <meta property="og:image:height" content="1066">
 <meta property="og:image:alt" content="The chalet and gazebo at 150 Mill Road at sunset">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="150 Mill Road, Pooles Corner PEI | $750,000">
+<meta name="twitter:title" content="150 Mill Road, Pooles Corner PEI | $699,000">
 <meta name="twitter:description" content="4.06 private acres with a swimming pond, wood-fired sauna, event dome and established rental income.">
 <meta name="twitter:image" content="https://150-mill-road.vercel.app/assets/150-mill-road-preview.jpg">
 <meta name="twitter:image:alt" content="The chalet and gazebo at 150 Mill Road at sunset">
@@ -31,7 +31,7 @@
 
   "datePosted": "2026-10-20",
   "image": "assets/photos/photo-25.webp",
-  "offers": { "@type": "Offer", "price": 750000, "priceCurrency": "CAD", "availability": "https://schema.org/InStock" },
+  "offers": { "@type": "Offer", "price": 699000, "priceCurrency": "CAD", "availability": "https://schema.org/InStock" },
   "about": {
     "@type": "SingleFamilyResidence",
     "address": { "@type": "PostalAddress", "streetAddress": "150 Mill Road", "addressLocality": "Pooles Corner", "addressRegion": "PE", "postalCode": "C0A 1G0", "addressCountry": "CA" },
@@ -356,7 +356,7 @@
       <h1>150 Mill Road</h1>
       <p class="tagline">A private 4-acre retreat near Montague, PEI, with its own swimming pond, wood-fired sauna and event dome.</p>
       <div class="facts">
-        <div class="fact"><b>$750,000</b><span>Asking</span></div>
+        <div class="fact"><b>$699,000</b><span>Asking</span></div>
         <div class="fact"><b>3</b><span>Bedrooms</span></div>
         <div class="fact"><b>2</b><span>Bathrooms</span></div>
         <div class="fact"><b>1,430</b><span>Sq ft finished</span></div>
@@ -620,7 +620,7 @@
         <div>
           <div class="field">
             <label for="down">Down payment <output id="downOut"></output></label>
-            <input type="range" id="down" min="50000" max="750000" step="5000" value="150000">
+            <input type="range" id="down" min="44900" max="699000" step="100" value="139800">
           </div>
           <div class="field">
             <label for="rate">Interest rate <output id="rateOut"></output></label>
@@ -684,7 +684,7 @@
 </footer>
 
 <div class="mbar" id="mbar">
-  <div class="price">$750,000<small>3 bed &middot; 2 bath &middot; 4.06 ac</small></div>
+  <div class="price">$699,000<small>3 bed &middot; 2 bath &middot; 4.06 ac</small></div>
   <a class="btn btn-line call" href="tel:+19022186700" aria-label="Call the agent">
     <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg>
   </a>
@@ -992,7 +992,7 @@
 
   // Share
   document.getElementById('share').addEventListener('click', async e => {
-    const data = { title: '150 Mill Road, Pooles Corner PEI', text: '4.06 private acres with a swimming pond, sauna and event dome. $750,000', url: location.href };
+    const data = { title: '150 Mill Road, Pooles Corner PEI', text: '4.06 private acres with a swimming pond, sauna and event dome. $699,000', url: location.href };
     if (navigator.share) { try { await navigator.share(data); } catch (_) {} return; }
     try { await navigator.clipboard.writeText(location.href); } catch (_) {}
     const s = e.currentTarget.querySelector('span'); s.textContent = 'Link copied';
@@ -1000,8 +1000,8 @@
   });
 
   // Mortgage calculator (Canadian semi-annual compounding, CMHC premium under 20% down)
-  const PRICE = 750000, TAX = 3139;
-  const MIN_DOWN = 500000 * 0.05 + (PRICE - 500000) * 0.10; // $50,000
+  const PRICE = 699000, TAX = 3139;
+  const MIN_DOWN = 500000 * 0.05 + (PRICE - 500000) * 0.10; // $44,900
   const $ = n => '$' + Math.round(n).toLocaleString('en-CA');
   const down = document.getElementById('down'), rate = document.getElementById('rate');
   down.min = MIN_DOWN;
